@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.venv/
+venv/
+outputs/*.xlsx
+outputs/*.csv
+data/candidates.jsonl
+data/job_description.docx
